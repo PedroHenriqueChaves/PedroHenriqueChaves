@@ -2,11 +2,6 @@
 
 ## Olá a todos! 👋 Meu nome é Pedro e sou Engenheiro de Software do Brasil.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph.svg">
-</picture>
-
 ## 🚀 Projetos
 
 ### [Sistema Bancário](https://github.com/PedroHenriqueChaves/Sistema-Bancario)
@@ -18,6 +13,11 @@ Simulador bancário didático, migrado de Java para PHP, Laravel e SQLite.
 
 ### [Neon Escape](https://github.com/PedroHenriqueChaves/Neon_Escape_PedroH)
 Jogo 2D de sobrevivência em uma cidade futurista, feito com Python e Pygame para a disciplina de Computação Gráfica.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph.svg">
+</picture>
 
 ## 🛠️ Tecnologias
 
