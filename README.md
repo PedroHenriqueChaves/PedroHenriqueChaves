@@ -2,6 +2,11 @@
 
 ## Olá a todos! 👋 Meu nome é Pedro e sou Engenheiro de Software do Brasil.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph.svg">
+</picture>
+
 ## 🚀 Projetos
 
 ### [Sistema Bancário](https://github.com/PedroHenriqueChaves/Sistema-Bancario)
@@ -48,7 +53,3 @@ Jogo 2D de sobrevivência em uma cidade futurista, feito com Python e Pygame par
   <img src="https://visitor-badge.laobi.icu/badge?page_id=PedroHenriqueChaves.PedroHenriqueChaves" alt="Visitas">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph-dark.svg">
-  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/PedroHenriqueChaves/PedroHenriqueChaves/output/pacman-contribution-graph.svg">
-</picture>
