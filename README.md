@@ -1,6 +1,18 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&text=Pedro%20Henrique%20Chaves&fontSize=42&fontColor=FFFFFF" alt="Pedro Henrique Chaves">
 
-## Hi all! 👋 My name is Pedro and I'm a Software Engineer from Brazil.
+## Olá a todos! 👋 Meu nome é Pedro e sou Engenheiro de Software do Brasil.
+
+## 🚀 Projetos
+
+### [Sistema Bancário](https://github.com/PedroHenriqueChaves/Sistema-Bancario)
+Simulador bancário didático, migrado de Java para PHP, Laravel e SQLite.
+
+- Cadastro de clientes e contas
+- Depósito, saque, transferência e extrato
+- Testes automatizados, análise estática e CI com GitHub Actions
+
+### [Neon Escape](https://github.com/PedroHenriqueChaves/Neon_Escape_PedroH)
+Jogo 2D de sobrevivência em uma cidade futurista, feito com Python e Pygame para a disciplina de Computação Gráfica.
 
 ## 🛠️ Tecnologias
 
